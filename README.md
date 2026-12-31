@@ -1,37 +1,35 @@
-# Mohammed Sharif — Research & Engineering Portfolio
+# Mohammed Sharif — Portfolio (Final)
 
-A responsive, static personal portfolio built with HTML, CSS and vanilla JavaScript. Designed for GitHub Pages.
+A responsive, editorial-style personal portfolio for GitHub Pages. The visual direction is restrained: dark charcoal, muted olive/neon-lime accents, subtle film grain, strong typography and quiet motion.
 
 ## Files
-- `index.html` — page structure and content
-- `styles.css` — responsive dark editorial design
-- `script.js` — mobile navigation, reveal animations and contact links
-- `assets/sharif-portrait.png` — homepage portrait
+- `index.html` — complete homepage and content
+- `styles.css` — responsive styling and visual details
+- `script.js` — navigation, scroll progress, reveal transitions and contact links
+- `assets/sharif-portrait.png` — portrait image
 
 ## Preview locally
-Open `index.html` in a browser. For a local development server, run:
-```bash
+Open `index.html` in a browser, or run this from the project folder:
+```powershell
 python -m http.server 8000
 ```
 Then visit `http://localhost:8000`.
 
 ## Before publishing
-1. Open `script.js`.
-2. Add your email, LinkedIn URL and GitHub URL to the `CONTACT` object.
-3. Check the wording of project descriptions and update any details that have changed.
-4. Add a PDF CV if you want a résumé link. The current version intentionally does not invent one.
+Open `script.js` and add your actual email and LinkedIn URL in the `CONTACT` object. GitHub is already linked to `https://github.com/BrainyTweaks`.
 
-## Publish with GitHub Pages
-1. Create a GitHub repository named `yourusername.github.io` (or any repository name).
-2. Upload the contents of this folder to the repository root. Keep `index.html` at the root.
-3. In the repository, open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select branch `main` and folder `/ (root)`, then save.
-6. Wait for GitHub Pages to publish the site. The URL will be shown in the Pages settings.
+Review the project descriptions, tools and research statements to ensure they accurately reflect your current work.
 
-For a repository named `yourusername.github.io`, the site URL is usually `https://yourusername.github.io/`. For another repository name, it is usually `https://yourusername.github.io/repository-name/`.
+## Update your existing GitHub Pages site
+Copy the contents of this folder into your existing `mohammed-sharif-portfolio` folder, replacing the old files. Keep `assets` next to `index.html`.
 
-## Notes
-- The site uses Google Fonts when online and falls back to system fonts when offline.
-- No framework, build step, paid service or backend is required.
-- The contact links show reminders until you add your real details in `script.js`.
+Then run:
+```powershell
+git add .
+git commit -m "Final portfolio redesign"
+git push
+```
+Your existing GitHub Pages URL remains:
+https://brainytweaks.github.io
+
+No framework, build step, animation library or backend is required. Google Fonts are loaded online; system font fallbacks are included. The site respects reduced-motion settings.
